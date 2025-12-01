@@ -1,0 +1,33 @@
+body {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+}
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+.container {
+    width: min(90%, 500px);
+    margin-inline: auto;
+    padding: 100px 0;
+}
+
+.main-image img {
+    aspect-ratio: 3/2;
+    object-fit: cover;
+}
+
+.thumbnail-wrap {
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.thumbnail-button img {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}

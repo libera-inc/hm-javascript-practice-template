@@ -1,0 +1,85 @@
+body {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+}
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+.container {
+    width: min(90%, 500px);
+    margin-inline: auto;
+    padding: 100px 0;
+}
+
+.form {
+    --color-form-border: #d8dee9;
+    --color-form-placeholder: #d8dee9;
+    --color-form-disabled: #b4b4b4;
+    --color-outline-focus-inside: #5e81ac;
+    --color-outline-focus-outside: #d8dee9;
+    --color-white: #fff;
+    --color-black: #424242;
+    --color-black-hover: #2b2b2b;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-text {
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px var(--color-form-border) inset;
+    outline: 0;
+    width: 100%;
+}
+
+.form-text::placeholder {
+    color: var(--color-form-placeholder);
+    font-weight: bold;
+}
+
+.form-text:focus {
+    box-shadow: 0 0 0 1px var(--color-outline-focus-inside) inset, 0 0 0 4px var(--color-outline-focus-outside);
+}
+
+.button {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    display: block;
+    padding: 14px 24px;
+    font-weight: bold;
+    border-radius: 100vh;
+    transition: background-color 0.3s;
+    outline: 0;
+    width: 100%;
+}
+
+@media (any-hover: hover) {
+    .c-button:hover {
+        background-color: var(--color-black-hover);
+    }
+}
+
+.button:focus-visible {
+    box-shadow: 0 0 0 1px var(--color-outline-focus-inside) inset, 0 0 0 4px var(--color-outline-focus-outside);
+    background-color: var(--color-black-hover);
+}
+
+.button:disabled {
+    background-color: var(--color-form-disabled);
+    cursor: not-allowed;
+}

@@ -1,0 +1,70 @@
+body {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+}
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+.container {
+    width: min(90%, 500px);
+    margin-inline: auto;
+    padding: 100px 0;
+}
+
+.color-box {
+    background-color: #ededed;
+    display: grid;
+    place-items: center;
+    padding: 80px 40px;
+    font-weight: bold;
+}
+
+.is-color-box-red {
+    background-color: rgb(255, 190, 190);
+}
+
+.is-color-box-blue {
+    background-color: rgb(193, 237, 255);
+}
+
+.is-color-box-green {
+    background-color: rgb(212, 255, 193);
+}
+
+.button-wrap {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.button {
+    font-weight: bold;
+    padding: 8px 8px;
+    border-radius: 14px;
+    font-size: 16px;
+}
+
+.button--red {
+    background-color: rgb(255, 190, 190);
+    border-bottom: 5px solid rgb(211, 131, 131);
+}
+
+.button--blue {
+    background-color: rgb(193, 237, 255);
+    border-bottom: 5px solid rgb(124, 181, 204);
+}
+
+.button--green {
+    background-color: rgb(212, 255, 193);
+    border-bottom: 5px solid rgb(158, 204, 137);
+}
+
+.button--reset {
+    background-color: rgb(222, 222, 222);
+    border-bottom: 5px solid rgb(175, 175, 175);
+}
